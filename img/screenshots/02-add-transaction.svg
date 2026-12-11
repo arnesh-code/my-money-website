@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 760" width="360" height="760" role="img" aria-label="My Money add transaction screen with expense and income segmented control, an amount of ₹1,240, category chips, a note and date row, and a save transaction button" font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+  <!-- Background -->
+  <rect x="0" y="0" width="360" height="760" fill="#FFFFFF"/>
+
+  <!-- ===== Status bar ===== -->
+  <g id="status-bar" fill="#0A1F16">
+    <text x="20" y="21" font-size="12" font-weight="600">9:41</text>
+    <rect x="288" y="16" width="3" height="4" rx="1"/>
+    <rect x="293" y="13" width="3" height="7" rx="1"/>
+    <rect x="298" y="10" width="3" height="10" rx="1"/>
+    <rect x="303" y="7" width="3" height="13" rx="1"/>
+    <path d="M310 12.5 Q315.5 7 321 12.5" fill="none" stroke="#0A1F16" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M312.5 15.5 Q315.5 12 318.5 15.5" fill="none" stroke="#0A1F16" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="315.5" cy="18.3" r="1.3"/>
+    <rect x="325" y="9" width="18" height="11" rx="3" fill="none" stroke="#0A1F16" stroke-width="1.2"/>
+    <rect x="327" y="11" width="12" height="7" rx="1.5"/>
+    <rect x="344.5" y="12.5" width="1.5" height="4" rx="0.75"/>
+  </g>
+
+  <!-- ===== App bar ===== -->
+  <g id="app-bar">
+    <path d="M26 44 L18 51 L26 58" fill="none" stroke="#0A1F16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="40" y="58" font-size="20" font-weight="600" fill="#0A1F16">Add transaction</text>
+  </g>
+
+  <!-- ===== Segmented control ===== -->
+  <g id="segmented-control">
+    <rect x="16" y="80" width="328" height="44" rx="12" fill="#F4F9F5"/>
+    <rect x="20" y="84" width="156" height="36" rx="10" fill="#16A34A"/>
+    <text x="98" y="107" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Expense</text>
+    <text x="260" y="107" font-size="13" font-weight="600" fill="#6B8579" text-anchor="middle">Income</text>
+  </g>
+
+  <!-- ===== Amount ===== -->
+  <g id="amount">
+    <text x="20" y="152" font-size="11" fill="#6B8579">Amount</text>
+    <text x="20" y="196" font-size="36" font-weight="700" fill="#0A1F16">₹1,240.00</text>
+    <rect x="190" y="170" width="3" height="34" rx="1.5" fill="#16A34A"/>
+    <rect x="20" y="216" width="320" height="1" fill="#EDF3EF"/>
+  </g>
+
+  <!-- ===== Category grid ===== -->
+  <g id="categories">
+    <text x="20" y="248" font-size="13" font-weight="600" fill="#0A1F16">Category</text>
+
+    <!-- Food (selected) -->
+    <g id="cat-food">
+      <rect x="16" y="260" width="102" height="76" rx="14" fill="#D1FAE5" stroke="#16A34A" stroke-width="1.5"/>
+      <rect x="53" y="274" width="28" height="28" rx="9" fill="#FFFFFF"/>
+      <g transform="translate(67,288)" fill="none" stroke="#15803D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-7.5 -1.5 A7.5 7.5 0 0 0 7.5 -1.5 Z"/>
+        <path d="M-4 -8.5 V-6 M0 -9.5 V-6 M4 -8.5 V-6"/>
+      </g>
+      <text x="67" y="322" font-size="11" font-weight="600" fill="#15803D" text-anchor="middle">Food</text>
+    </g>
+
+    <!-- Transport -->
+    <g id="cat-transport">
+      <rect x="129" y="260" width="102" height="76" rx="14" fill="#FFFFFF" stroke="#E6EFE9"/>
+      <rect x="166" y="274" width="28" height="28" rx="9" fill="#EAF7EF"/>
+      <g transform="translate(180,288)" fill="none" stroke="#16A34A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="-6" y="-6.5" width="12" height="11" rx="2.5"/>
+        <path d="M-6 -1.5 H6"/>
+        <circle cx="-3" cy="7" r="1.2" fill="#16A34A" stroke="none"/>
+        <circle cx="3" cy="7" r="1.2" fill="#16A34A" stroke="none"/>
+      </g>
+      <text x="180" y="322" font-size="11" fill="#6B8579" text-anchor="middle">Transport</text>
+    </g>
+
+    <!-- Shopping -->
+    <g id="cat-shopping">
+      <rect x="242" y="260" width="102" height="76" rx="14" fill="#FFFFFF" stroke="#E6EFE9"/>
+      <rect x="279" y="274" width="28" height="28" rx="9" fill="#EAF7EF"/>
+      <g transform="translate(293,288)" fill="none" stroke="#16A34A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-6 -3 H6 L5 6 H-5 Z"/>
+        <path d="M-3 -3 V-5 A3 3 0 0 1 3 -5 V-3"/>
+      </g>
+      <text x="293" y="322" font-size="11" fill="#6B8579" text-anchor="middle">Shopping</text>
+    </g>
+
+    <!-- Bills -->
+    <g id="cat-bills">
+      <rect x="16" y="346" width="102" height="76" rx="14" fill="#FFFFFF" stroke="#E6EFE9"/>
+      <rect x="53" y="360" width="28" height="28" rx="9" fill="#EAF7EF"/>
+      <g transform="translate(67,374)" fill="none" stroke="#16A34A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-5 -7.5 H2 L5 -4.5 V7.5 H-5 Z"/>
+        <path d="M2 -7.5 V-4.5 H5"/>
+        <path d="M-2 0 H2 M-2 3.5 H2"/>
+      </g>
+      <text x="67" y="408" font-size="11" fill="#6B8579" text-anchor="middle">Bills</text>
+    </g>
+
+    <!-- Health -->
+    <g id="cat-health">
+      <rect x="129" y="346" width="102" height="76" rx="14" fill="#FFFFFF" stroke="#E6EFE9"/>
+      <rect x="166" y="360" width="28" height="28" rx="9" fill="#EAF7EF"/>
+      <g transform="translate(180,374)" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round">
+        <path d="M0 -6 V6"/>
+        <path d="M-6 0 H6"/>
+      </g>
+      <text x="180" y="408" font-size="11" fill="#6B8579" text-anchor="middle">Health</text>
+    </g>
+
+    <!-- Entertainment -->
+    <g id="cat-entertainment">
+      <rect x="242" y="346" width="102" height="76" rx="14" fill="#FFFFFF" stroke="#E6EFE9"/>
+      <rect x="279" y="360" width="28" height="28" rx="9" fill="#EAF7EF"/>
+      <g transform="translate(293,374)">
+        <path d="M-4 -6 L6 0 L-4 6 Z" fill="#16A34A"/>
+      </g>
+      <text x="293" y="408" font-size="11" fill="#6B8579" text-anchor="middle">Entertainment</text>
+    </g>
+  </g>
+
+  <!-- ===== Note ===== -->
+  <g id="note">
+    <text x="20" y="446" font-size="13" font-weight="600" fill="#0A1F16">Note</text>
+    <rect x="16" y="458" width="328" height="46" rx="12" fill="#F4F9F5" stroke="#E6EFE9"/>
+    <text x="36" y="486" font-size="13" fill="#0A1F16">Weekend groceries</text>
+  </g>
+
+  <!-- ===== Date ===== -->
+  <g id="date">
+    <text x="20" y="528" font-size="13" font-weight="600" fill="#0A1F16">Date</text>
+    <rect x="16" y="540" width="328" height="46" rx="12" fill="#F4F9F5" stroke="#E6EFE9"/>
+    <g fill="none" stroke="#6B8579" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="34" y="555" width="16" height="16" rx="3"/>
+      <path d="M34 560 H50"/>
+      <path d="M38 552.5 V556.5 M46 552.5 V556.5"/>
+    </g>
+    <text x="58" y="568" font-size="13" fill="#0A1F16">Today, 12 Dec</text>
+    <path d="M320 559 L325 563 L320 567" fill="none" stroke="#6B8579" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- ===== Save button ===== -->
+  <g id="save-button">
+    <rect x="16" y="604" width="328" height="54" rx="12" fill="#16A34A"/>
+    <text x="180" y="637" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Save transaction</text>
+  </g>
+
+  <!-- ===== Bottom navigation ===== -->
+  <g id="bottom-nav">
+    <rect x="0" y="692" width="360" height="68" fill="#FFFFFF"/>
+    <rect x="0" y="692" width="360" height="1" fill="#EDF3EF"/>
+
+    <!-- Home -->
+    <g transform="translate(45,715)" fill="none" stroke="#6B8579" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-7 1 L0 -6 L7 1"/>
+      <path d="M-5 -0.5 L-5 6.5 L5 6.5 L5 -0.5"/>
+    </g>
+    <text x="45" y="741" font-size="10" fill="#6B8579" text-anchor="middle">Home</text>
+
+    <!-- Transactions (active) -->
+    <g transform="translate(135,715)" fill="none" stroke="#16A34A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-7 -3 H6"/>
+      <path d="M3 -6.5 L6.5 -3 L3 0.5"/>
+      <path d="M7 3 H-6"/>
+      <path d="M-3 -0.5 L-6.5 3 L-3 6.5"/>
+    </g>
+    <text x="135" y="741" font-size="10" font-weight="600" fill="#16A34A" text-anchor="middle">Transactions</text>
+
+    <!-- Budgets -->
+    <g transform="translate(225,715)" fill="none" stroke="#6B8579" stroke-width="1.7">
+      <circle cx="0" cy="0" r="7"/>
+      <circle cx="0" cy="0" r="3.2"/>
+    </g>
+    <circle cx="225" cy="715" r="1.3" fill="#6B8579"/>
+    <text x="225" y="741" font-size="10" fill="#6B8579" text-anchor="middle">Budgets</text>
+
+    <!-- Analysis -->
+    <g transform="translate(315,715)" fill="none" stroke="#6B8579" stroke-width="1.7" stroke-linecap="round">
+      <path d="M-8 6.5 H8"/>
+      <path d="M-5 6.5 V0.5"/>
+      <path d="M0 6.5 V-6"/>
+      <path d="M5 6.5 V-2.5"/>
+    </g>
+    <text x="315" y="741" font-size="10" fill="#6B8579" text-anchor="middle">Analysis</text>
+  </g>
+</svg>

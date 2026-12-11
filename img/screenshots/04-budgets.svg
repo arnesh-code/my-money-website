@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 760" width="360" height="760" role="img" aria-label="My Money budgets screen showing a ₹30,000 monthly budget at 57 percent spent, category budgets for food, transport, shopping and entertainment, and a floating add button" font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+  <!-- Background -->
+  <rect x="0" y="0" width="360" height="760" fill="#FFFFFF"/>
+
+  <!-- ===== Status bar ===== -->
+  <g id="status-bar" fill="#0A1F16">
+    <text x="20" y="21" font-size="12" font-weight="600">9:41</text>
+    <rect x="288" y="16" width="3" height="4" rx="1"/>
+    <rect x="293" y="13" width="3" height="7" rx="1"/>
+    <rect x="298" y="10" width="3" height="10" rx="1"/>
+    <rect x="303" y="7" width="3" height="13" rx="1"/>
+    <path d="M310 12.5 Q315.5 7 321 12.5" fill="none" stroke="#0A1F16" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M312.5 15.5 Q315.5 12 318.5 15.5" fill="none" stroke="#0A1F16" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="315.5" cy="18.3" r="1.3"/>
+    <rect x="325" y="9" width="18" height="11" rx="3" fill="none" stroke="#0A1F16" stroke-width="1.2"/>
+    <rect x="327" y="11" width="12" height="7" rx="1.5"/>
+    <rect x="344.5" y="12.5" width="1.5" height="4" rx="0.75"/>
+  </g>
+
+  <!-- ===== App bar ===== -->
+  <g id="app-bar">
+    <text x="20" y="58" font-size="20" font-weight="600" fill="#0A1F16">Budgets</text>
+  </g>
+
+  <!-- ===== Monthly budget summary card ===== -->
+  <g id="monthly-budget">
+    <rect x="16" y="76" width="328" height="132" rx="16" fill="#F4F9F5" stroke="#E6EFE9"/>
+    <text x="36" y="106" font-size="12" fill="#6B8579">Monthly budget</text>
+    <text x="324" y="106" font-size="14" font-weight="600" fill="#0A1F16" text-anchor="end">₹30,000</text>
+    <text x="36" y="146" font-size="26" font-weight="700" fill="#0A1F16">₹17,150</text>
+    <text x="152" y="146" font-size="13" fill="#6B8579">of ₹30,000</text>
+    <text x="324" y="146" font-size="14" font-weight="600" fill="#16A34A" text-anchor="end">57%</text>
+    <!-- progress -->
+    <rect x="36" y="162" width="288" height="10" rx="5" fill="#E6EFE9"/>
+    <rect x="36" y="162" width="164" height="10" rx="5" fill="#16A34A"/>
+    <text x="36" y="194" font-size="12" font-weight="600" fill="#15803D">₹12,850 left</text>
+    <text x="324" y="194" font-size="11" fill="#6B8579" text-anchor="end">Resets 1 Jan</text>
+  </g>
+
+  <!-- ===== Section header ===== -->
+  <g id="section-header">
+    <text x="20" y="236" font-size="13" font-weight="600" fill="#0A1F16">By category</text>
+    <text x="340" y="236" font-size="11" fill="#6B8579" text-anchor="end">Dec 2026</text>
+  </g>
+
+  <!-- ===== Food budget (72%) ===== -->
+  <g id="budget-food">
+    <rect x="16" y="250" width="328" height="76" rx="16" fill="#FFFFFF" stroke="#E6EFE9"/>
+    <text x="36" y="280" font-size="14" font-weight="600" fill="#0A1F16">Food</text>
+    <text x="324" y="280" font-size="12" fill="#6B8579" text-anchor="end">₹7,200 of ₹10,000</text>
+    <rect x="36" y="294" width="288" height="8" rx="4" fill="#EDF3EF"/>
+    <rect x="36" y="294" width="207" height="8" rx="4" fill="#16A34A"/>
+    <text x="36" y="316" font-size="11" font-weight="600" fill="#16A34A">72% used</text>
+    <text x="324" y="316" font-size="11" fill="#6B8579" text-anchor="end">₹2,800 left</text>
+  </g>
+
+  <!-- ===== Transport budget (45%) ===== -->
+  <g id="budget-transport">
+    <rect x="16" y="334" width="328" height="76" rx="16" fill="#FFFFFF" stroke="#E6EFE9"/>
+    <text x="36" y="364" font-size="14" font-weight="600" fill="#0A1F16">Transport</text>
+    <text x="324" y="364" font-size="12" fill="#6B8579" text-anchor="end">₹1,350 of ₹3,000</text>
+    <rect x="36" y="378" width="288" height="8" rx="4" fill="#EDF3EF"/>
+    <rect x="36" y="378" width="130" height="8" rx="4" fill="#16A34A"/>
+    <text x="36" y="400" font-size="11" font-weight="600" fill="#16A34A">45% used</text>
+    <text x="324" y="400" font-size="11" fill="#6B8579" text-anchor="end">₹1,650 left</text>
+  </g>
+
+  <!-- ===== Shopping budget (86%) ===== -->
+  <g id="budget-shopping">
+    <rect x="16" y="418" width="328" height="76" rx="16" fill="#FFFFFF" stroke="#E6EFE9"/>
+    <text x="36" y="448" font-size="14" font-weight="600" fill="#0A1F16">Shopping</text>
+    <text x="324" y="448" font-size="12" fill="#6B8579" text-anchor="end">₹4,300 of ₹5,000</text>
+    <rect x="36" y="462" width="288" height="8" rx="4" fill="#EDF3EF"/>
+    <rect x="36" y="462" width="248" height="8" rx="4" fill="#F59E0B"/>
+    <text x="36" y="484" font-size="11" font-weight="600" fill="#F59E0B">86% used</text>
+    <text x="324" y="484" font-size="11" fill="#6B8579" text-anchor="end">₹700 left</text>
+  </g>
+
+  <!-- ===== Entertainment budget (95%) ===== -->
+  <g id="budget-entertainment">
+    <rect x="16" y="502" width="328" height="76" rx="16" fill="#FFFFFF" stroke="#E6EFE9"/>
+    <text x="36" y="532" font-size="14" font-weight="600" fill="#0A1F16">Entertainment</text>
+    <text x="324" y="532" font-size="12" fill="#6B8579" text-anchor="end">₹2,850 of ₹3,000</text>
+    <rect x="36" y="546" width="288" height="8" rx="4" fill="#EDF3EF"/>
+    <rect x="36" y="546" width="274" height="8" rx="4" fill="#EF4444"/>
+    <text x="36" y="568" font-size="11" font-weight="600" fill="#EF4444">95% used</text>
+    <text x="324" y="568" font-size="11" fill="#6B8579" text-anchor="end">₹150 left</text>
+  </g>
+
+  <!-- ===== Floating action button ===== -->
+  <g id="fab">
+    <defs>
+      <filter id="fabShadow" x="-60%" y="-60%" width="220%" height="220%">
+        <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#16A34A" flood-opacity="0.35"/>
+      </filter>
+    </defs>
+    <circle cx="312" cy="640" r="26" fill="#16A34A" filter="url(#fabShadow)"/>
+    <path d="M312 629 V651 M301 640 H323" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- ===== Bottom navigation ===== -->
+  <g id="bottom-nav">
+    <rect x="0" y="692" width="360" height="68" fill="#FFFFFF"/>
+    <rect x="0" y="692" width="360" height="1" fill="#EDF3EF"/>
+
+    <!-- Home -->
+    <g transform="translate(45,715)" fill="none" stroke="#6B8579" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-7 1 L0 -6 L7 1"/>
+      <path d="M-5 -0.5 L-5 6.5 L5 6.5 L5 -0.5"/>
+    </g>
+    <text x="45" y="741" font-size="10" fill="#6B8579" text-anchor="middle">Home</text>
+
+    <!-- Transactions -->
+    <g transform="translate(135,715)" fill="none" stroke="#6B8579" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-7 -3 H6"/>
+      <path d="M3 -6.5 L6.5 -3 L3 0.5"/>
+      <path d="M7 3 H-6"/>
+      <path d="M-3 -0.5 L-6.5 3 L-3 6.5"/>
+    </g>
+    <text x="135" y="741" font-size="10" fill="#6B8579" text-anchor="middle">Transactions</text>
+
+    <!-- Budgets (active) -->
+    <g transform="translate(225,715)" fill="none" stroke="#16A34A" stroke-width="1.7">
+      <circle cx="0" cy="0" r="7"/>
+      <circle cx="0" cy="0" r="3.2"/>
+    </g>
+    <circle cx="225" cy="715" r="1.3" fill="#16A34A"/>
+    <text x="225" y="741" font-size="10" font-weight="600" fill="#16A34A" text-anchor="middle">Budgets</text>
+
+    <!-- Analysis -->
+    <g transform="translate(315,715)" fill="none" stroke="#6B8579" stroke-width="1.7" stroke-linecap="round">
+      <path d="M-8 6.5 H8"/>
+      <path d="M-5 6.5 V0.5"/>
+      <path d="M0 6.5 V-6"/>
+      <path d="M5 6.5 V-2.5"/>
+    </g>
+    <text x="315" y="741" font-size="10" fill="#6B8579" text-anchor="middle">Analysis</text>
+  </g>
+</svg>

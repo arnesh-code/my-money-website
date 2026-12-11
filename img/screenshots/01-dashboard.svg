@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 760" width="360" height="760" role="img" aria-label="My Money dashboard screen showing a total balance of ₹24,850, income and expense pills, a weekly spending bar chart and three recent transactions" font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+  <!-- Background -->
+  <rect x="0" y="0" width="360" height="760" fill="#FFFFFF"/>
+
+  <!-- ===== Status bar ===== -->
+  <g id="status-bar" fill="#0A1F16">
+    <text x="20" y="21" font-size="12" font-weight="600">9:41</text>
+    <rect x="288" y="16" width="3" height="4" rx="1"/>
+    <rect x="293" y="13" width="3" height="7" rx="1"/>
+    <rect x="298" y="10" width="3" height="10" rx="1"/>
+    <rect x="303" y="7" width="3" height="13" rx="1"/>
+    <path d="M310 12.5 Q315.5 7 321 12.5" fill="none" stroke="#0A1F16" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M312.5 15.5 Q315.5 12 318.5 15.5" fill="none" stroke="#0A1F16" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="315.5" cy="18.3" r="1.3"/>
+    <rect x="325" y="9" width="18" height="11" rx="3" fill="none" stroke="#0A1F16" stroke-width="1.2"/>
+    <rect x="327" y="11" width="12" height="7" rx="1.5"/>
+    <rect x="344.5" y="12.5" width="1.5" height="4" rx="0.75"/>
+  </g>
+
+  <!-- ===== App bar ===== -->
+  <g id="app-bar">
+    <text x="20" y="58" font-size="20" font-weight="600" fill="#0A1F16">My Money</text>
+    <text x="20" y="78" font-size="12" fill="#6B8579">Good morning, Arnesh</text>
+    <circle cx="326" cy="52" r="16" fill="#D1FAE5"/>
+    <text x="326" y="57" font-size="13" font-weight="600" fill="#15803D" text-anchor="middle">A</text>
+  </g>
+
+  <!-- ===== Balance card ===== -->
+  <g id="balance-card">
+    <rect x="16" y="92" width="328" height="144" rx="16" fill="#F4F9F5" stroke="#E6EFE9"/>
+    <text x="36" y="124" font-size="12" fill="#6B8579">Total balance</text>
+    <text x="36" y="164" font-size="32" font-weight="700" fill="#0A1F16">₹24,850.00</text>
+    <!-- pills -->
+    <rect x="36" y="182" width="132" height="30" rx="15" fill="#D1FAE5"/>
+    <text x="102" y="202" font-size="12" font-weight="600" fill="#15803D" text-anchor="middle">Income ₹42,000</text>
+    <rect x="176" y="182" width="140" height="30" rx="15" fill="#FDECEC"/>
+    <text x="246" y="202" font-size="12" font-weight="600" fill="#EF4444" text-anchor="middle">Expenses ₹17,150</text>
+  </g>
+
+  <!-- ===== This month : bar chart ===== -->
+  <g id="this-month">
+    <text x="20" y="268" font-size="13" font-weight="600" fill="#0A1F16">This month</text>
+    <text x="340" y="268" font-size="11" fill="#6B8579" text-anchor="end">Dec 2026</text>
+    <rect x="16" y="282" width="328" height="132" rx="16" fill="#F4F9F5"/>
+    <!-- bars -->
+    <g fill="#16A34A">
+      <rect x="36"  y="340" width="24" height="46" rx="6"/>
+      <rect x="80"  y="324" width="24" height="62" rx="6"/>
+      <rect x="124" y="348" width="24" height="38" rx="6" fill="#BFE0CD"/>
+      <rect x="168" y="312" width="24" height="74" rx="6"/>
+      <rect x="212" y="334" width="24" height="52" rx="6"/>
+      <rect x="256" y="356" width="24" height="30" rx="6" fill="#BFE0CD"/>
+      <rect x="300" y="326" width="24" height="60" rx="6"/>
+    </g>
+    <!-- weekday labels -->
+    <g font-size="10" fill="#6B8579" text-anchor="middle">
+      <text x="48"  y="404">M</text>
+      <text x="92"  y="404">T</text>
+      <text x="136" y="404">W</text>
+      <text x="180" y="404">T</text>
+      <text x="224" y="404">F</text>
+      <text x="268" y="404">S</text>
+      <text x="312" y="404">S</text>
+    </g>
+  </g>
+
+  <!-- ===== Recent transactions ===== -->
+  <g id="recent-transactions">
+    <text x="20" y="446" font-size="13" font-weight="600" fill="#0A1F16">Recent transactions</text>
+    <text x="340" y="446" font-size="12" font-weight="600" fill="#16A34A" text-anchor="end">See all</text>
+
+    <!-- row 1 : Groceries -->
+    <g id="row-groceries">
+      <rect x="16" y="460" width="328" height="60" rx="16" fill="#FFFFFF" stroke="#E6EFE9"/>
+      <rect x="32" y="474" width="32" height="32" rx="10" fill="#EAF7EF"/>
+      <g transform="translate(48,490)" fill="none" stroke="#16A34A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M-6 -5 H6 L5 6 H-5 Z"/>
+        <path d="M-3 -5 V-7 A3 3 0 0 1 3 -7 V-5"/>
+      </g>
+      <text x="76" y="487" font-size="14" font-weight="600" fill="#0A1F16">Groceries</text>
+      <text x="76" y="505" font-size="11" fill="#6B8579">Food · UPI</text>
+      <text x="328" y="494" font-size="14" font-weight="600" fill="#EF4444" text-anchor="end">-₹1,240</text>
+    </g>
+
+    <!-- row 2 : Salary -->
+    <g id="row-salary">
+      <rect x="16" y="528" width="328" height="60" rx="16" fill="#FFFFFF" stroke="#E6EFE9"/>
+      <rect x="32" y="542" width="32" height="32" rx="10" fill="#EAF7EF"/>
+      <g transform="translate(48,558)" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M0 7 V-7"/>
+        <path d="M-5 -2 L0 -7 L5 -2"/>
+      </g>
+      <text x="76" y="555" font-size="14" font-weight="600" fill="#0A1F16">Salary</text>
+      <text x="76" y="573" font-size="11" fill="#6B8579">Income · Bank</text>
+      <text x="328" y="562" font-size="14" font-weight="600" fill="#16A34A" text-anchor="end">+₹42,000</text>
+    </g>
+
+    <!-- row 3 : Netflix -->
+    <g id="row-netflix">
+      <rect x="16" y="596" width="328" height="60" rx="16" fill="#FFFFFF" stroke="#E6EFE9"/>
+      <rect x="32" y="610" width="32" height="32" rx="10" fill="#EAF7EF"/>
+      <g transform="translate(48,626)">
+        <path d="M-4 -6 L6 0 L-4 6 Z" fill="#EF4444"/>
+      </g>
+      <text x="76" y="623" font-size="14" font-weight="600" fill="#0A1F16">Netflix</text>
+      <text x="76" y="641" font-size="11" fill="#6B8579">Entertainment · Card</text>
+      <text x="328" y="630" font-size="14" font-weight="600" fill="#EF4444" text-anchor="end">-₹649</text>
+    </g>
+  </g>
+
+  <!-- ===== Bottom navigation ===== -->
+  <g id="bottom-nav">
+    <rect x="0" y="692" width="360" height="68" fill="#FFFFFF"/>
+    <rect x="0" y="692" width="360" height="1" fill="#EDF3EF"/>
+
+    <!-- Home (active) -->
+    <g transform="translate(45,715)" fill="none" stroke="#16A34A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-7 1 L0 -6 L7 1"/>
+      <path d="M-5 -0.5 L-5 6.5 L5 6.5 L5 -0.5"/>
+    </g>
+    <text x="45" y="741" font-size="10" font-weight="600" fill="#16A34A" text-anchor="middle">Home</text>
+
+    <!-- Transactions -->
+    <g transform="translate(135,715)" fill="none" stroke="#6B8579" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-7 -3 H6"/>
+      <path d="M3 -6.5 L6.5 -3 L3 0.5"/>
+      <path d="M7 3 H-6"/>
+      <path d="M-3 -0.5 L-6.5 3 L-3 6.5"/>
+    </g>
+    <text x="135" y="741" font-size="10" fill="#6B8579" text-anchor="middle">Transactions</text>
+
+    <!-- Budgets -->
+    <g transform="translate(225,715)" fill="none" stroke="#6B8579" stroke-width="1.7">
+      <circle cx="0" cy="0" r="7"/>
+      <circle cx="0" cy="0" r="3.2"/>
+    </g>
+    <circle cx="225" cy="715" r="1.3" fill="#6B8579"/>
+    <text x="225" y="741" font-size="10" fill="#6B8579" text-anchor="middle">Budgets</text>
+
+    <!-- Analysis -->
+    <g transform="translate(315,715)" fill="none" stroke="#6B8579" stroke-width="1.7" stroke-linecap="round">
+      <path d="M-8 6.5 H8"/>
+      <path d="M-5 6.5 V0.5"/>
+      <path d="M0 6.5 V-6"/>
+      <path d="M5 6.5 V-2.5"/>
+    </g>
+    <text x="315" y="741" font-size="10" fill="#6B8579" text-anchor="middle">Analysis</text>
+  </g>
+</svg>

@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 760" width="360" height="760" role="img" aria-label="My Money analysis screen for December showing income of ₹42,000, expenses of ₹17,150, a four week spending trend chart and spending by category bars" font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+  <!-- Background -->
+  <rect x="0" y="0" width="360" height="760" fill="#FFFFFF"/>
+
+  <!-- ===== Status bar ===== -->
+  <g id="status-bar" fill="#0A1F16">
+    <text x="20" y="21" font-size="12" font-weight="600">9:41</text>
+    <rect x="288" y="16" width="3" height="4" rx="1"/>
+    <rect x="293" y="13" width="3" height="7" rx="1"/>
+    <rect x="298" y="10" width="3" height="10" rx="1"/>
+    <rect x="303" y="7" width="3" height="13" rx="1"/>
+    <path d="M310 12.5 Q315.5 7 321 12.5" fill="none" stroke="#0A1F16" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M312.5 15.5 Q315.5 12 318.5 15.5" fill="none" stroke="#0A1F16" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="315.5" cy="18.3" r="1.3"/>
+    <rect x="325" y="9" width="18" height="11" rx="3" fill="none" stroke="#0A1F16" stroke-width="1.2"/>
+    <rect x="327" y="11" width="12" height="7" rx="1.5"/>
+    <rect x="344.5" y="12.5" width="1.5" height="4" rx="0.75"/>
+  </g>
+
+  <!-- ===== App bar with month selector ===== -->
+  <g id="app-bar">
+    <text x="20" y="58" font-size="20" font-weight="600" fill="#0A1F16">Analysis</text>
+    <rect x="238" y="38" width="106" height="34" rx="17" fill="#F4F9F5" stroke="#E6EFE9"/>
+    <text x="286" y="59" font-size="12" font-weight="600" fill="#0A1F16" text-anchor="middle">December</text>
+    <path d="M320 52.5 L330 52.5 L325 59 Z" fill="#6B8579"/>
+  </g>
+
+  <!-- ===== Summary cards ===== -->
+  <g id="summary">
+    <!-- Income -->
+    <g id="summary-income">
+      <rect x="16" y="84" width="158" height="84" rx="16" fill="#FFFFFF" stroke="#E6EFE9"/>
+      <rect x="32" y="98" width="28" height="28" rx="9" fill="#D1FAE5"/>
+      <g transform="translate(46,112)" fill="none" stroke="#16A34A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M0 7 V-7"/>
+        <path d="M-5 -2 L0 -7 L5 -2"/>
+      </g>
+      <text x="68" y="116" font-size="11" fill="#6B8579">Income</text>
+      <text x="32" y="156" font-size="20" font-weight="700" fill="#0A1F16">₹42,000</text>
+    </g>
+    <!-- Expenses -->
+    <g id="summary-expenses">
+      <rect x="186" y="84" width="158" height="84" rx="16" fill="#FFFFFF" stroke="#E6EFE9"/>
+      <rect x="202" y="98" width="28" height="28" rx="9" fill="#FDECEC"/>
+      <g transform="translate(216,112)" fill="none" stroke="#EF4444" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M0 -7 V7"/>
+        <path d="M-5 2 L0 7 L5 2"/>
+      </g>
+      <text x="238" y="116" font-size="11" fill="#6B8579">Expenses</text>
+      <text x="202" y="156" font-size="20" font-weight="700" fill="#0A1F16">₹17,150</text>
+    </g>
+  </g>
+
+  <!-- ===== Spending trend chart ===== -->
+  <g id="trend-chart">
+    <rect x="16" y="184" width="328" height="216" rx="16" fill="#FFFFFF" stroke="#E6EFE9"/>
+    <text x="36" y="208" font-size="12" font-weight="600" fill="#0A1F16">Spending trend</text>
+    <text x="324" y="208" font-size="11" fill="#6B8579" text-anchor="end">Dec 1 – 12</text>
+
+    <defs>
+      <linearGradient id="areaGradient" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#16A34A" stop-opacity="0.30"/>
+        <stop offset="1" stop-color="#16A34A" stop-opacity="0.00"/>
+      </linearGradient>
+    </defs>
+
+    <!-- horizontal gridlines -->
+    <g stroke="#EDF3EF" stroke-width="1">
+      <path d="M40 224 H324"/>
+      <path d="M40 267 H324"/>
+      <path d="M40 309 H324"/>
+      <path d="M40 352 H324"/>
+    </g>
+
+    <!-- area + line -->
+    <path d="M64 318 C 92 318, 120 256, 148 256 C 176 256, 204 284, 232 284 C 260 284, 288 236, 316 236 L316 352 L64 352 Z" fill="url(#areaGradient)"/>
+    <path d="M64 318 C 92 318, 120 256, 148 256 C 176 256, 204 284, 232 284 C 260 284, 288 236, 316 236" fill="none" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- data points -->
+    <g fill="#FFFFFF" stroke="#16A34A" stroke-width="2.5">
+      <circle cx="64" cy="318" r="4"/>
+      <circle cx="148" cy="256" r="4"/>
+      <circle cx="232" cy="284" r="4"/>
+      <circle cx="316" cy="236" r="4"/>
+    </g>
+
+    <!-- x-axis labels -->
+    <g font-size="10" fill="#6B8579" text-anchor="middle">
+      <text x="64" y="372">W1</text>
+      <text x="148" y="372">W2</text>
+      <text x="232" y="372">W3</text>
+      <text x="316" y="372">W4</text>
+    </g>
+  </g>
+
+  <!-- ===== Spending by category ===== -->
+  <g id="spending-by-category">
+    <text x="20" y="430" font-size="13" font-weight="600" fill="#0A1F16">Spending by category</text>
+
+    <!-- Food 38% -->
+    <g id="cat-food-bar">
+      <text x="20" y="462" font-size="13" fill="#0A1F16">Food</text>
+      <text x="340" y="462" font-size="12" font-weight="600" fill="#16A34A" text-anchor="end">38%</text>
+      <rect x="20" y="470" width="320" height="8" rx="4" fill="#EDF3EF"/>
+      <rect x="20" y="470" width="122" height="8" rx="4" fill="#16A34A"/>
+    </g>
+
+    <!-- Bills 24% -->
+    <g id="cat-bills-bar">
+      <text x="20" y="506" font-size="13" fill="#0A1F16">Bills</text>
+      <text x="340" y="506" font-size="12" font-weight="600" fill="#15803D" text-anchor="end">24%</text>
+      <rect x="20" y="514" width="320" height="8" rx="4" fill="#EDF3EF"/>
+      <rect x="20" y="514" width="77" height="8" rx="4" fill="#15803D"/>
+    </g>
+
+    <!-- Transport 19% -->
+    <g id="cat-transport-bar">
+      <text x="20" y="550" font-size="13" fill="#0A1F16">Transport</text>
+      <text x="340" y="550" font-size="12" font-weight="600" fill="#F59E0B" text-anchor="end">19%</text>
+      <rect x="20" y="558" width="320" height="8" rx="4" fill="#EDF3EF"/>
+      <rect x="20" y="558" width="61" height="8" rx="4" fill="#F59E0B"/>
+    </g>
+
+    <!-- Other 19% -->
+    <g id="cat-other-bar">
+      <text x="20" y="594" font-size="13" fill="#0A1F16">Other</text>
+      <text x="340" y="594" font-size="12" font-weight="600" fill="#6B8579" text-anchor="end">19%</text>
+      <rect x="20" y="602" width="320" height="8" rx="4" fill="#EDF3EF"/>
+      <rect x="20" y="602" width="61" height="8" rx="4" fill="#BFE0CD"/>
+    </g>
+  </g>
+
+  <!-- ===== Bottom navigation ===== -->
+  <g id="bottom-nav">
+    <rect x="0" y="692" width="360" height="68" fill="#FFFFFF"/>
+    <rect x="0" y="692" width="360" height="1" fill="#EDF3EF"/>
+
+    <!-- Home -->
+    <g transform="translate(45,715)" fill="none" stroke="#6B8579" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-7 1 L0 -6 L7 1"/>
+      <path d="M-5 -0.5 L-5 6.5 L5 6.5 L5 -0.5"/>
+    </g>
+    <text x="45" y="741" font-size="10" fill="#6B8579" text-anchor="middle">Home</text>
+
+    <!-- Transactions -->
+    <g transform="translate(135,715)" fill="none" stroke="#6B8579" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-7 -3 H6"/>
+      <path d="M3 -6.5 L6.5 -3 L3 0.5"/>
+      <path d="M7 3 H-6"/>
+      <path d="M-3 -0.5 L-6.5 3 L-3 6.5"/>
+    </g>
+    <text x="135" y="741" font-size="10" fill="#6B8579" text-anchor="middle">Transactions</text>
+
+    <!-- Budgets -->
+    <g transform="translate(225,715)" fill="none" stroke="#6B8579" stroke-width="1.7">
+      <circle cx="0" cy="0" r="7"/>
+      <circle cx="0" cy="0" r="3.2"/>
+    </g>
+    <circle cx="225" cy="715" r="1.3" fill="#6B8579"/>
+    <text x="225" y="741" font-size="10" fill="#6B8579" text-anchor="middle">Budgets</text>
+
+    <!-- Analysis (active) -->
+    <g transform="translate(315,715)" fill="none" stroke="#16A34A" stroke-width="1.7" stroke-linecap="round">
+      <path d="M-8 6.5 H8"/>
+      <path d="M-5 6.5 V0.5"/>
+      <path d="M0 6.5 V-6"/>
+      <path d="M5 6.5 V-2.5"/>
+    </g>
+    <text x="315" y="741" font-size="10" font-weight="600" fill="#16A34A" text-anchor="middle">Analysis</text>
+  </g>
+</svg>

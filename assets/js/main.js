@@ -36,7 +36,7 @@ const FALLBACK_RELEASES = [
       '',
       '### Platform',
       '- Android',
-      '- Version: 1.0.1',
+      '- Version: 1.02',
     ].join('\n'),
     assets: [
       {
